@@ -1,0 +1,65 @@
+/* Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.container h1 {
+    color: #2d3748;
+    margin-bottom: 25px;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Links styled as buttons */
+.buttons a {
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    background: #43cea2;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.buttons a:hover {
+    background: #2bbf90;
+    transform: scale(1.05);
+}
+
+/* Logout button different color */
+.buttons a:last-child {
+    background: #ff4b5c;
+}
+
+.buttons a:last-child:hover {
+    background: #e63946;
+}
+
+/* Click effect */
+.buttons a:active {
+    transform: scale(0.97);
+}
