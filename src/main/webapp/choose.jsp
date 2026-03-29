@@ -14,7 +14,6 @@
         <button onclick="location.href='add.jsp'">Add Item</button>
         <button onclick="location.href='remove.jsp'">Remove Item</button>
         <button onclick="location.href='display'">Display Items</button>
-        <button onclick="location.href='sort.jsp'">Sort Items</button>
         <button onclick="location.href='search.jsp'">Search Item</button>
         <button onclick="location.href='order.jsp'">Process Order</button>
     </div>

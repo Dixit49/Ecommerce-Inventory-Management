@@ -7,5 +7,4 @@ public interface Productdao {
     public List<Product> get();
     public void remove(int id);
 
-
 }
