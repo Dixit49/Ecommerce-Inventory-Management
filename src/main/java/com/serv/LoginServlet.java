@@ -15,5 +15,8 @@ public class LoginServlet extends HttpServlet {
           if(password.equals("ecom")){
               resp.sendRedirect("choose.jsp");
           }
+          else{
+              resp.sendRedirect("index.jsp");
+          }
     }
 }

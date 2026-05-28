@@ -28,6 +28,14 @@ public class Productdaoimpl implements Productdao {
        return this.jdbcTemplate.query(query,rowMapper);
     }
     @Override
+    public void updateQuantity(int id, int quantity) {
+
+        String query =
+                "update product set quantity=? where id=?";
+
+        jdbcTemplate.update(query, quantity, id);
+    }
+    @Override
     public void remove(int id) {
         String query = "delete from product where id = ?";
         int result = this.jdbcTemplate.update(query, id);
